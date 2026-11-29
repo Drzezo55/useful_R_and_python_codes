@@ -45,6 +45,7 @@ sheets as general references.
 | File | Topics |
 |---|---|
 | [bash_cheatsheet.sh](bash/bash_cheatsheet.sh) | navigation, files, viewing and searching, CSV processing (`cut`, `sort`, `awk`, `sed`), pipes, variables, conditions, loops, scripts, processes, archives, ssh |
+| [bioinformatics_bash_cheatsheet.sh](bash/bioinformatics_bash_cheatsheet.sh) | conda setup, downloading from SRA, FASTA/FASTQ one-liners, seqkit, QC and trimming (FastQC, MultiQC, fastp), alignment (BWA, Bowtie2, HISAT2), samtools, variant calling with bcftools, bedtools, GTF/GFF, RNA-seq counts (featureCounts, Salmon), pipeline scripts, SLURM |
 
 ### Git (`git/`)
 | File | Topics |
