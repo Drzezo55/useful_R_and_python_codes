@@ -26,6 +26,8 @@ sheets as general references.
 | [01_python_basics_ch1-3.ipynb](python/01_python_basics_ch1-3.ipynb) | IPython, functions, control flow, tuples, lists, dicts, `datetime`, exceptions |
 | [02_numpy_pandas_ch4-6.ipynb](python/02_numpy_pandas_ch4-6.ipynb) | NumPy arrays, pandas `Series` and `DataFrame`, indexing, `drop` |
 | [03_cleaning_merging_plotting_ch7-9.ipynb](python/03_cleaning_merging_plotting_ch7-9.ipynb) | missing data, duplicates, `map`, `cut`, dummies, `merge`, matplotlib and pandas plotting |
+| [04_numpy_cheatsheet.ipynb](python/04_numpy_cheatsheet.ipynb) | creating arrays, dtypes, random numbers, indexing and boolean filtering, broadcasting, statistics, `np.where`, reshaping, combining, sorting/unique, linear algebra, saving/loading |
+| [05_plotting_cheatsheet.ipynb](python/05_plotting_cheatsheet.ipynb) | matplotlib (line, scatter, histogram, bar, box, pie, subplots, customising, styles), pandas `.plot()`, seaborn (regplot, histplot, box/violin, heatmap, facets, pairplot), saving figures, choosing a plot |
 
 ### SQL (`sql/`)
 | File | Topics |
@@ -46,7 +48,7 @@ sheets as general references.
 
 - **R:** open the `.R` files in RStudio and run line by line (`Ctrl+Enter`). You need
   `install.packages(c("tidyverse", "nycflights13", "ggrepel"))`.
-- **Python:** open the notebooks in Jupyter or VS Code. You need `numpy`, `pandas`, `matplotlib`.
+- **Python:** open the notebooks in Jupyter or VS Code. You need `numpy`, `pandas`, `matplotlib` and `seaborn`.
 - **SQL:** paste the queries into any SQL client. The example tables at the top of the file
   can be created in SQLite, PostgreSQL or DuckDB.
 - **Bash / Git:** reference sheets. Copy the command you need into a terminal.
